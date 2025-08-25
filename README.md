@@ -2,6 +2,11 @@
 
 Simple Rust GUI application for converting image sequences into video files, based on FFmpeg.
 
+
+<img width="1568" height="1069" alt="image" src="https://github.com/user-attachments/assets/2df8b28b-315b-431b-a247-8dfc69cf1b11" />
+
+
+
 ## Features
 
 - **Flexible Resolution**: 720p, 1080p, 4K, or custom resolutions.
